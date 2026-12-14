@@ -1,0 +1,12 @@
+# Versions used to obtain the results in this repository (Python 3.12)
+scikit-learn==1.8.0
+pandas==3.0.1
+numpy==2.2.6
+joblib==1.5.3
+matplotlib==3.10.8
+# reads and writes .xlsx files (src/check_pieces.py, src/explain_hotel.py, experiments/impact_model.py)
+openpyxl
+# writes the PDF report for the hotel management (src/pdf_report.py); tested with reportlab 5.0.1
+reportlab
+# live demo (app/app.py); tested with streamlit 1.68.0
+streamlit

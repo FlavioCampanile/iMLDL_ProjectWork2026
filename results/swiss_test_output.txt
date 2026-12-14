@@ -1,0 +1,160 @@
+Swiss test set: 300 reviews, 10 hotels, 290 with liked / disliked known, mean score 8.79
+DistilBERT thresholds (HRAST validation): Cleanliness 0.20, Comfort 0.50, Facilities 0.30, Location 0.50, Restaurant 0.40, Staff 0.15, View 0.15, Breakfast 0.65, Room 0.45, Pool 0.25, Beach 0.15, Bathroom 0.45, Bar 0.25, Bed 0.55, Parking 0.50, Noise 0.25, Check-in & reception 0.35, Lift 0.15, Value for money 0.20, Wi-Fi 0.05, Hotel overall (building, decor) 0.35
+
+=== Check 1: topics found by the product against the hand labels (300 reviews x 21 topics) ===
+                              method  F1 Neg  precision Neg  recall Neg  F1 Pos  precision Pos  recall Pos  criticisms counted  true criticisms  wrong criticisms  of which praise  missed criticisms
+           Model 1 on Booking blocks   0.688          0.592       0.823   0.850          0.859       0.842                 502              361               205               73                 64
+     Fixed rule + Model 1 (one text)   0.657          0.556       0.803   0.841          0.849       0.834                 522              361               232               93                 71
+Baseline: keywords on Booking blocks   0.682          0.656       0.709   0.849          0.881       0.820                 390              361               134               51                105
+    Baseline: one text, all negative   0.364          0.230       0.867   0.000          0.000       0.000                1359              361              1046              821                 48
+        DistilBERT on Booking blocks   0.712          0.601       0.873   0.860          0.856       0.864                 524              361               209               62                 46
+  Fixed rule + DistilBERT (one text)   0.675          0.554       0.864   0.846          0.844       0.848                 563              361               251               99                 49
+wrong criticisms = topic counted as criticized that the guest does not criticize; of which praise = the guest actually PRAISES it
+
+F1 per topic, Model 1 on Booking blocks (only topics with at least 5 true labels on that side):
+                          true        predicted           F1      
+side                       Neg    Pos       Neg    Pos   Neg   Pos
+topic                                                             
+Bar                        7.0   12.0       8.0   14.0  0.80  0.77
+Bathroom/Shower (toilet)  20.0   12.0      22.0   12.0  0.90  1.00
+Bed                       18.0   21.0      20.0   22.0  0.89  0.88
+Breakfast                 28.0   89.0      32.0   88.0  0.93  0.97
+Clean                     14.0   69.0      17.0   70.0  0.71  0.95
+Comfort                    6.0   48.0      28.0   66.0  0.35  0.72
+Facilities/Amenities      64.0   87.0      72.0   49.0  0.81  0.56
+Generic                   12.0   80.0      49.0   81.0  0.30  0.68
+Location                  31.0  153.0      36.0  157.0  0.57  0.95
+Noise                     20.0   13.0      27.0   11.0  0.85  0.58
+Parking                   13.0    9.0      13.0    8.0  1.00  0.82
+Pool                       NaN   11.0       NaN   11.0   NaN  0.91
+Reception-checkin          8.0   25.0      11.0   17.0  0.42  0.67
+Restaurant (dinner)       16.0   27.0       8.0   14.0  0.58  0.59
+Room                      42.0  102.0      79.0  115.0  0.63  0.84
+Staff                     12.0  163.0      22.0  159.0  0.53  0.96
+Value for money           28.0   15.0      34.0   26.0  0.71  0.49
+View (Balcony)            14.0   71.0      16.0   68.0  0.47  0.96
+Wrong criticisms by topic (Model 1 on Booking blocks): Cleanliness 6, Comfort 22, Facilities 17, Location 17, Restaurant 1, Staff 13, View 9, Breakfast 4, Room 41, Pool 1, Bathroom 3, Bar 2, Bed 3, Noise 7, Check-in & reception 7, Value for money 12, Hotel overall (building, decor) 40
+
+F1 per topic, DistilBERT on Booking blocks (only topics with at least 5 true labels on that side):
+                          true        predicted           F1      
+side                       Neg    Pos       Neg    Pos   Neg   Pos
+topic                                                             
+Bar                        7.0   12.0       9.0   20.0  0.88  0.75
+Bathroom/Shower (toilet)  20.0   12.0      23.0   12.0  0.88  1.00
+Bed                       18.0   21.0      22.0   22.0  0.85  0.88
+Breakfast                 28.0   89.0      35.0   87.0  0.89  0.97
+Clean                     14.0   69.0      17.0   68.0  0.77  0.98
+Comfort                    6.0   48.0      29.0   65.0  0.34  0.78
+Facilities/Amenities      64.0   87.0      68.0   68.0  0.86  0.70
+Generic                   12.0   80.0      53.0   76.0  0.25  0.65
+Location                  31.0  153.0      36.0  157.0  0.66  0.95
+Noise                     20.0   13.0      30.0    9.0  0.80  0.45
+Parking                   13.0    9.0      13.0    9.0  1.00  0.89
+Pool                       NaN   11.0       NaN   15.0   NaN  0.85
+Reception-checkin          8.0   25.0      17.0   20.0  0.48  0.53
+Restaurant (dinner)       16.0   27.0      15.0   24.0  0.71  0.78
+Room                      42.0  102.0      73.0  110.0  0.71  0.86
+Staff                     12.0  163.0      20.0  159.0  0.69  0.97
+Value for money           28.0   15.0      41.0   20.0  0.67  0.57
+View (Balcony)            14.0   71.0      14.0   69.0  0.50  0.94
+Wrong criticisms by topic (DistilBERT on Booking blocks): Cleanliness 5, Comfort 23, Facilities 11, Location 14, Restaurant 4, Staff 9, View 7, Breakfast 7, Room 32, Pool 2, Bathroom 4, Bar 2, Bed 5, Noise 10, Check-in & reception 11, Value for money 18, Hotel overall (building, decor) 45
+
+=== Check 2: fixed rule, side of each piece against the Booking blocks ===
+  from 'liked': 917 pieces, right side 85.7%
+  from 'disliked': 515 pieces, right side 83.7%
+  all: 1432 pieces, right side 85.0%
+
+=== Check 3: predicted mean score of each hotel (Model 3) ===
+                     hotel  true score  score from labels  score (blocks)  score (one text)  score (BERT blocks)  score (BERT one text)
+           citizenM Zürich        8.33               8.53            8.13              8.17                 8.12                   8.07
+          Riffelalp Resort        9.50               9.19            9.02              9.01                 8.90                   8.68
+      Schweizerhof Zermatt        9.63               9.24            8.82              8.88                 8.95                   8.78
+           Hotel Capricorn        9.43               9.29            9.06              8.90                 9.02                   8.91
+Suitenhotel Parco Paradiso        8.90               9.03            8.96              8.83                 8.92                   8.85
+        Hotel Royal Luzern        8.10               8.73            8.64              8.57                 8.66                   8.63
+    Swissôtel Kursaal Bern        9.07               8.75            8.43              8.45                 8.43                   8.38
+            Hotel Mirabeau        8.53               8.69            8.59              8.69                 8.56                   8.67
+ibis Genève Centre Nations        8.20               8.56            8.25              8.29                 8.35                   8.36
+       B&B HOTEL St Gallen        8.20               8.71            8.42              8.35                 8.36                   8.40
+  (Model 3 learned its weights from the topics of Model 1: with DistilBERT the score is only indicative)
+  score from labels  mean error 0.31   correlation with the true score 0.89
+  score (blocks)     mean error 0.34   correlation with the true score 0.73
+  score (one text)   mean error 0.35   correlation with the true score 0.79
+  score (BERT blocks) mean error 0.35   correlation with the true score 0.75
+  score (BERT one text) mean error 0.42   correlation with the true score 0.60
+  baseline (always 8.372) mean error 0.55
+  (only 10 hotels: the correlation is very uncertain)
+
+=== Check 4: Fix first of the product against the same rule applied to the hand labels ===
+citizenM Zürich
+   labels:       Fix first: -   |   Protect: Staff, Hotel overall (building, decor), Facilities
+   blocks:       Fix first: Room, Noise, Comfort, Facilities, Location   (same n.1: False, right 0 of 5; Protect 2 of 3)
+   one text:     Fix first: Room, Noise, Bed, Comfort, Facilities   (same n.1: False, right 0 of 5; Protect 2 of 3)
+   BERT blocks:  Fix first: Room, Cleanliness, Noise, Comfort, Bathroom   (same n.1: False, right 0 of 5; Protect 2 of 3)
+   BERT one text:Fix first: Room, Cleanliness, Noise, Bed, Comfort, Bathroom, Facilities   (same n.1: False, right 0 of 7; Protect 2 of 3)
+Riffelalp Resort
+   labels:       Fix first: -   |   Protect: Staff, View, Hotel overall (building, decor)
+   blocks:       Fix first: Location   (same n.1: False, right 0 of 1; Protect 3 of 3)
+   one text:     Fix first: Location   (same n.1: False, right 0 of 1; Protect 3 of 3)
+   BERT blocks:  Fix first: Value for money   (same n.1: False, right 0 of 1; Protect 3 of 3)
+   BERT one text:Fix first: Staff, Value for money, Noise, Location   (same n.1: False, right 0 of 4; Protect 3 of 3)
+Schweizerhof Zermatt
+   labels:       Fix first: Noise   |   Protect: Staff, Hotel overall (building, decor), Location
+   blocks:       Fix first: Noise   (same n.1: True, right 1 of 1; Protect 2 of 3)
+   one text:     Fix first: Noise   (same n.1: True, right 1 of 1; Protect 3 of 3)
+   BERT blocks:  Fix first: Noise   (same n.1: True, right 1 of 1; Protect 3 of 3)
+   BERT one text:Fix first: Noise, Location   (same n.1: True, right 1 of 2; Protect 3 of 3)
+Hotel Capricorn
+   labels:       Fix first: -   |   Protect: Staff, Facilities, View
+   blocks:       Fix first: -   (same n.1: True, right 0 of 0; Protect 2 of 3)
+   one text:     Fix first: Location, Facilities   (same n.1: False, right 0 of 2; Protect 2 of 3)
+   BERT blocks:  Fix first: -   (same n.1: True, right 0 of 0; Protect 3 of 3)
+   BERT one text:Fix first: Location, Facilities   (same n.1: False, right 0 of 2; Protect 2 of 3)
+Suitenhotel Parco Paradiso
+   labels:       Fix first: Location   |   Protect: Staff, View, Room
+   blocks:       Fix first: Value for money   (same n.1: False, right 0 of 1; Protect 3 of 3)
+   one text:     Fix first: Value for money   (same n.1: False, right 0 of 1; Protect 3 of 3)
+   BERT blocks:  Fix first: Value for money, Location   (same n.1: False, right 1 of 2; Protect 3 of 3)
+   BERT one text:Fix first: Value for money, Location   (same n.1: False, right 1 of 2; Protect 3 of 3)
+Hotel Royal Luzern
+   labels:       Fix first: Location, Facilities, Restaurant, Breakfast   |   Protect: Staff, View, Hotel overall (building, decor)
+   blocks:       Fix first: Location, Facilities, Breakfast   (same n.1: True, right 3 of 3; Protect 3 of 3)
+   one text:     Fix first: Facilities, Location, Breakfast   (same n.1: False, right 3 of 3; Protect 3 of 3)
+   BERT blocks:  Fix first: Facilities, Location, Breakfast   (same n.1: False, right 3 of 3; Protect 3 of 3)
+   BERT one text:Fix first: Facilities, Location, Breakfast   (same n.1: False, right 3 of 3; Protect 3 of 3)
+Swissôtel Kursaal Bern
+   labels:       Fix first: Bathroom, Room   |   Protect: Staff, Hotel overall (building, decor), Location
+   blocks:       Fix first: Room, Bathroom   (same n.1: False, right 2 of 2; Protect 3 of 3)
+   one text:     Fix first: Room, Bathroom, Facilities   (same n.1: False, right 2 of 3; Protect 3 of 3)
+   BERT blocks:  Fix first: Room, Bathroom, Facilities   (same n.1: False, right 2 of 3; Protect 3 of 3)
+   BERT one text:Fix first: Room, Staff, Bathroom   (same n.1: False, right 2 of 3; Protect 2 of 3)
+Hotel Mirabeau
+   labels:       Fix first: Breakfast   |   Protect: Staff, Hotel overall (building, decor), Room
+   blocks:       Fix first: Breakfast   (same n.1: True, right 1 of 1; Protect 3 of 3)
+   one text:     Fix first: -   (same n.1: False, right 0 of 0; Protect 3 of 3)
+   BERT blocks:  Fix first: Breakfast   (same n.1: True, right 1 of 1; Protect 3 of 3)
+   BERT one text:Fix first: Breakfast   (same n.1: True, right 1 of 1; Protect 3 of 3)
+ibis Genève Centre Nations
+   labels:       Fix first: Facilities, Breakfast   |   Protect: Staff, Location, Hotel overall (building, decor)
+   blocks:       Fix first: Room, Facilities, Comfort, Breakfast   (same n.1: False, right 2 of 4; Protect 3 of 3)
+   one text:     Fix first: Room, Facilities, Comfort, Breakfast   (same n.1: False, right 2 of 4; Protect 3 of 3)
+   BERT blocks:  Fix first: Room, Facilities, Breakfast, Comfort   (same n.1: False, right 2 of 4; Protect 3 of 3)
+   BERT one text:Fix first: Room, Facilities, Breakfast, Comfort   (same n.1: False, right 2 of 4; Protect 3 of 3)
+B&B HOTEL St Gallen
+   labels:       Fix first: Location, Facilities   |   Protect: Staff, Hotel overall (building, decor), Room
+   blocks:       Fix first: Location, Value for money, Facilities, Comfort   (same n.1: True, right 2 of 4; Protect 2 of 3)
+   one text:     Fix first: Room, Facilities   (same n.1: False, right 1 of 2; Protect 2 of 3)
+   BERT blocks:  Fix first: Location, Value for money, Facilities, Comfort   (same n.1: True, right 2 of 4; Protect 2 of 3)
+   BERT one text:Fix first: Room, Facilities, Location   (same n.1: False, right 2 of 3; Protect 2 of 3)
+Same n.1 as the labels (blocks): 5 of 10 hotels
+Same n.1 as the labels (one text): 1 of 10 hotels
+Same n.1 as the labels (BERT blocks): 4 of 10 hotels
+Same n.1 as the labels (BERT one text): 2 of 10 hotels
+
+Saved: results/swiss_test_methods.csv, results/swiss_test_topics.csv, results/swiss_test_hotels.csv
+
+=== Bootstrap of the F1 difference DistilBERT - Model 1 (1,000 resamples, seed 42; script not in the repo) ===
+DistilBERT on Booking blocks        Neg: diff +0.024  95% by review [+0.000, +0.048]  by hotel [+0.009, +0.038]
+DistilBERT on Booking blocks        Pos: diff +0.010  95% by review [-0.005, +0.024]  by hotel [-0.004, +0.027]
+Fixed rule + DistilBERT (one text)  Neg: diff +0.018  95% by review [-0.008, +0.045]  by hotel [-0.011, +0.049]
+Fixed rule + DistilBERT (one text)  Pos: diff +0.004  95% by review [-0.011, +0.020]  by hotel [-0.008, +0.017]

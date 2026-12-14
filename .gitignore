@@ -1,0 +1,33 @@
+# data/: only the README and the team's hotel catalogue are on GitHub. The Kaggle datasets are
+# downloaded (licenses and size), the files made by the scripts are recreated, and the reviews
+# copied by hand stay on our computers (see data/README.md).
+data/*
+!data/README.md
+!data/Hotel_Database.xlsx
+# PDF reports of the Swiss hotels: they quote real reviews
+results/reports/
+# models/: the trained models are small and tracked, so the report and the demo run
+# without retraining. Recreate them with the scripts in src/ (see models/README.md).
+models/*
+!models/README.md
+!models/topic_model.joblib
+!models/sentiment_model.joblib
+!models/impact_weights.csv
+!models/impact_intercept.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Live demo: files with real reviews and the request log stay on our computers
+app/demo_files/
+app/requests_log.csv

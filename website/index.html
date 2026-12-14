@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roomor – where to look first in your hotel</title>
+  <meta name="description" content="Roomor reads a hotel's guest reviews and shows where to look first: the problems that cost the most rating points, each with the sentences guests wrote. Built for independent hotels.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="roomor-logo" viewBox="4.48 -193.88 935.93 208.57">
+    <path d="M53.71 0L16.48 0L16.48-181.88L87.40-181.88Q108.15-181.88 122.68-174.56Q137.21-167.24 144.84-153.93Q152.47-140.63 152.47-122.68Q152.47-104.74 144.71-91.74Q136.96-78.74 122.31-71.90L122.31-71.90Q121.22-71.41 120.24-70.92L120.24-70.92L158.94 0L117.68 0L82.89-64.94L53.71-64.94L53.71 0ZM53.71-151.12L53.71-95.09L80.57-95.09Q92.04-95.09 99.37-98.21Q106.69-101.32 110.35-107.48Q114.01-113.65 114.01-122.68L114.01-122.68Q114.01-131.96 110.35-138.24Q106.69-144.53 99.30-147.83Q91.92-151.12 80.44-151.12L80.44-151.12L53.71-151.12Z"/>
+    <path d="M238.34 2.69L238.34 2.69Q217.84 2.69 202.82-6.16Q187.81-15.01 179.69-30.82Q171.57-46.63 171.57-67.63L171.57-67.63Q171.57-88.87 179.69-104.68Q187.81-120.48 202.82-129.33Q217.84-138.18 238.34-138.18L238.34-138.18Q258.97-138.18 273.93-129.33Q288.88-120.48 297.00-104.68Q305.12-88.87 305.12-67.63L305.12-67.63Q305.12-46.63 297.00-30.82Q288.88-15.01 273.93-6.16Q258.97 2.69 238.34 2.69ZM238.34-26.12L238.34-26.12Q248.11-26.12 254.70-31.56Q261.29-36.99 264.59-46.45Q267.89-55.91 267.89-67.75L267.89-67.75Q267.89-79.83 264.59-89.23Q261.29-98.63 254.70-104.00Q248.11-109.38 238.34-109.38L238.34-109.38Q228.58-109.38 222.05-104.00Q215.52-98.63 212.22-89.23Q208.93-79.83 208.93-67.75L208.93-67.75Q208.93-55.91 212.22-46.45Q215.52-36.99 222.05-31.56Q228.58-26.12 238.34-26.12Z"/>
+    <g transform="translate(227.91 -90.40) scale(0.91813)"><circle cx="10" cy="9" r="9"/><path d="M6 12 L14 12 L17.5 46 L2.5 46 Z"/></g>
+    <g transform="translate(325.67 -141.25) scale(1.01619)"><rect x="53.49" y="-12" width="7" height="13"/><rect x="41.99" y="-20" width="30" height="8" rx="4"/><path fill-rule="evenodd" d="M0 108 L0 69.5 A56.99 69.5 0 0 1 113.98 69.5 L113.98 108 Z M37 108 L37 101 L27 101 L27 69.5 A29.99 47.5 0 0 1 86.98 69.5 L86.98 101 L76.98 101 L76.98 108 Z"/><path d="M-10 139 L-10 130 L1 115 L112.98 115 L123.98 130 L123.98 139 Z"/></g>
+    <path d="M506.90 0L470.28 0L470.28-136.47L504.21-136.47L505.68-109.99Q508.49-117.55 512.76-123.05L512.76-123.05Q518.86-130.98 527.16-134.77Q535.46-138.55 544.62-138.55L544.62-138.55Q559.39-138.55 568.42-129.27L568.42-129.27Q575.63-121.83 579.78-108.03L579.78-108.03Q582.71-116.09 587.47-121.95L587.47-121.95Q594.30-130.37 603.76-134.46Q613.22-138.55 623.60-138.55L623.60-138.55Q636.17-138.55 646.00-133.06Q655.83-127.56 661.50-117.25Q667.18-106.93 667.18-92.04L667.18-92.04L667.18 0L630.56 0L630.56-85.08Q630.56-96.68 624.27-102.29Q617.98-107.91 608.83-107.91L608.83-107.91Q601.99-107.91 596.93-104.92Q591.86-101.93 589.11-96.56Q586.37-91.19 586.37-83.98L586.37-83.98L586.37 0L550.97 0L550.97-86.06Q550.97-96.07 545.05-101.99Q539.13-107.91 529.73-107.91L529.73-107.91Q523.26-107.91 518.07-104.98Q512.88-102.05 509.89-96.37Q506.90-90.70 506.90-82.52L506.90-82.52L506.90 0Z"/>
+    <path d="M756.96 2.69L756.96 2.69Q736.46 2.69 721.44-6.16Q706.43-15.01 698.31-30.82Q690.19-46.63 690.19-67.63L690.19-67.63Q690.19-88.87 698.31-104.68Q706.43-120.48 721.44-129.33Q736.46-138.18 756.96-138.18L756.96-138.18Q777.59-138.18 792.55-129.33Q807.50-120.48 815.62-104.68Q823.74-88.87 823.74-67.63L823.74-67.63Q823.74-46.63 815.62-30.82Q807.50-15.01 792.55-6.16Q777.59 2.69 756.96 2.69ZM756.96-26.12L756.96-26.12Q766.73-26.12 773.32-31.56Q779.91-36.99 783.21-46.45Q786.50-55.91 786.50-67.75L786.50-67.75Q786.50-79.83 783.21-89.23Q779.91-98.63 773.32-104.00Q766.73-109.38 756.96-109.38L756.96-109.38Q747.20-109.38 740.67-104.00Q734.14-98.63 730.84-89.23Q727.54-79.83 727.54-67.75L727.54-67.75Q727.54-55.91 730.84-46.45Q734.14-36.99 740.67-31.56Q747.20-26.12 756.96-26.12Z"/>
+    <path d="M883.37 0L846.75 0L846.75-136.47L882.15-136.47L882.15-112.67L883.61-112.67Q887.40-125.37 896.25-131.84Q905.10-138.31 916.57-138.31L916.57-138.31Q919.38-138.31 922.68-138.00Q925.97-137.70 928.41-137.08L928.41-137.08L928.41-104.37Q925.97-105.22 921.33-105.71Q916.69-106.20 912.54-106.20L912.54-106.20Q904.24-106.20 897.53-102.60Q890.82-99.00 887.09-92.59Q883.37-86.18 883.37-77.64L883.37-77.64L883.37 0Z"/>
+  </symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="#top" aria-label="Roomor, back to top">
+      <svg class="logo" role="img" aria-hidden="true"><use href="#roomor-logo"/></svg>
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#report">The report</a></li>
+        <li><a href="#evidence">Evidence</a></li>
+        <li><a href="#limits">Limits</a></li>
+        <li><a href="#team">Team</a></li>
+      </ul>
+    </nav>
+    <a class="button button-small" href="#try">Try the demo</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero: the product's one job, and a review read the way Roomor reads it -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>Know where to look first.</h1>
+        <p class="lede">Roomor reads your hotel’s guest reviews and points to the problems that cost the most rating points, each with the sentences guests actually wrote. You check the evidence, you decide where the budget goes.</p>
+        <div class="actions">
+          <a class="button" href="#try">Try the demo</a>
+          <a class="text-link" href="#how">See how it works</a>
+        </div>
+      </div>
+
+      <figure class="review" aria-labelledby="review-caption">
+        <div class="review-sheet">
+          <p class="review-score"><span class="num">7</span> out of 10</p>
+          <p class="review-text">
+            <span class="mark mark-pos" style="--i:0">Staff were lovely</span> and
+            <span class="mark mark-pos" style="--i:1">the view of the lake was beautiful</span>.
+            But <span class="mark mark-neg" style="--i:2">the walls are thin, we heard the neighbours every night</span>.
+            <span class="mark mark-neg" style="--i:3">No fridge in the room</span>, and
+            <span class="mark mark-neg" style="--i:4">breakfast was cold by nine</span>.
+          </p>
+        </div>
+        <ol class="notes" aria-label="What Roomor finds in this review">
+          <li class="note note-pos" style="--i:0"><span class="note-topic">Staff</span> <span class="num">+0.68</span></li>
+          <li class="note note-pos" style="--i:1"><span class="note-topic">View</span> <span class="num">+0.28</span></li>
+          <li class="note note-neg" style="--i:2"><span class="note-topic">Noise</span> <span class="num">−0.42</span></li>
+          <li class="note note-neg" style="--i:3"><span class="note-topic">Facilities</span> <span class="num">−0.25</span></li>
+          <li class="note note-neg" style="--i:4"><span class="note-topic">Breakfast</span> <span class="num">−0.22</span></li>
+        </ol>
+        <figcaption id="review-caption">An example review, marked the way Roomor reads it. Each number is how much higher or lower, on average, guests score a hotel when they praise or criticise that topic.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- The insight that motivates the product -->
+  <section class="section insight" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="prose">
+        <h2 id="insight-title">Some things only count when they go wrong.</h2>
+        <p>Location is praised in almost half of all reviews, yet a compliment about it is worth only 0.17 points. A complaint about cleanliness costs 0.70 points, while a compliment about it adds 0.08. Counting how often a topic comes up does not tell you what to fix first. Its cost does.</p>
+      </div>
+
+      <figure class="chart" aria-labelledby="chart-caption">
+        <div class="chart-head" aria-hidden="true">
+          <span>When criticised</span>
+          <span></span>
+          <span>When praised</span>
+        </div>
+        <ul class="chart-rows">
+          <li><span class="bar neg" style="--v:0.80"><span class="num">−0.80</span></span><span class="topic">Staff</span><span class="bar pos" style="--v:0.68"><span class="num">+0.68</span></span></li>
+          <li><span class="bar neg" style="--v:0.70"><span class="num">−0.70</span></span><span class="topic">Cleanliness</span><span class="bar pos" style="--v:0.08"><span class="num">+0.08</span></span></li>
+          <li><span class="bar neg" style="--v:0.61"><span class="num">−0.61</span></span><span class="topic">Room</span><span class="bar pos" style="--v:0.23"><span class="num">+0.23</span></span></li>
+          <li><span class="bar neg" style="--v:0.50"><span class="num">−0.50</span></span><span class="topic">Bed</span><span class="bar pos" style="--v:0.21"><span class="num">+0.21</span></span></li>
+          <li><span class="bar neg" style="--v:0.46"><span class="num">−0.46</span></span><span class="topic">Bathroom</span><span class="bar pos" style="--v:0.10"><span class="num">+0.10</span></span></li>
+          <li><span class="bar neg" style="--v:0.42"><span class="num">−0.42</span></span><span class="topic">Noise</span><span class="bar pos" style="--v:0.12"><span class="num">+0.12</span></span></li>
+          <li><span class="bar neg" style="--v:0.39"><span class="num">−0.39</span></span><span class="topic">Value for money</span><span class="bar pos" style="--v:0.06"><span class="num">+0.06</span></span></li>
+          <li><span class="bar neg" style="--v:0.25"><span class="num">−0.25</span></span><span class="topic">Location</span><span class="bar pos" style="--v:0.17"><span class="num">+0.17</span></span></li>
+          <li><span class="bar neg" style="--v:0.22"><span class="num">−0.22</span></span><span class="topic">Breakfast</span><span class="bar pos" style="--v:0.22"><span class="num">+0.22</span></span></li>
+          <li><span class="bar neg faint" style="--v:0.01"><span class="num">0.00*</span></span><span class="topic">View</span><span class="bar pos" style="--v:0.28"><span class="num">+0.28</span></span></li>
+        </ul>
+        <figcaption id="chart-caption">Average difference in the guest score (out of 10) when a review criticises or praises a topic, all other topics held equal. Learned from 515,738 Booking.com reviews of 1,492 hotels in six European cities, 2015–2017. These are associations: fixing a problem does not guarantee the same gain. *Not distinguishable from zero.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Three steps: a real sequence, so numbered -->
+  <section class="section how" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">How it works</h2>
+      <ol class="steps">
+        <li>
+          <h3>Paste your reviews</h3>
+          <p>Copy the reviews of your hotel from Booking.com, Google or TripAdvisor and paste them in. Nothing to install, nothing to connect. Roomor reads English reviews; at least 100 from the last 12 to 18 months give a stable result.</p>
+        </li>
+        <li>
+          <h3>Roomor reads every sentence</h3>
+          <p>Each review is cut into pieces. One model finds which of 21 topics a piece talks about, from staff to Wi‑Fi; a second decides whether it is praise or criticism. The models were trained once, on public data, and work for any hotel.</p>
+        </li>
+        <li>
+          <h3>You see where to look first</h3>
+          <p>A third model knows how much each topic moves the guest score. Roomor compares your hotel with a typical hotel and lists the topics that are clearly worse, the costliest first, each with the sentences it comes from. Next to them, the strengths worth protecting.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- A real report -->
+  <section class="section report" id="report" aria-labelledby="report-title">
+    <div class="wrap report-grid">
+      <div class="prose">
+        <h2 id="report-title">One page, two lists</h2>
+        <p>The report says where to look first and what to protect. It is a list of places to check, not an order: every topic comes with the sentences it was built from, so you can read what guests actually wrote before you spend anything.</p>
+        <p class="small">Shown on the right: Roomor’s output for a 3‑star hotel in Lucerne, from 30 Booking.com reviews written in 2026. Hotel name and guest sentences left out.</p>
+      </div>
+
+      <div class="report-doc">
+        <h3>Fix first</h3>
+        <p class="doc-sub">Where to look first: topics criticised clearly more often than in a typical hotel, the costliest first.</p>
+        <table>
+          <thead>
+            <tr><th scope="col">Topic</th><th scope="col">Criticised in</th><th scope="col">Typical hotel</th><th scope="col">Per complaint</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Location</th><td class="num">20%</td><td class="num">8%</td><td class="num">−0.25</td></tr>
+            <tr><th scope="row">Facilities</th><td class="num">30%</td><td class="num">18%</td><td class="num">−0.25</td></tr>
+            <tr><th scope="row">Breakfast</th><td class="num">20%</td><td class="num">10%</td><td class="num">−0.22</td></tr>
+          </tbody>
+        </table>
+
+        <h3>Protect</h3>
+        <p class="doc-sub">Strengths that bring in the most points across all reviews.</p>
+        <table>
+          <thead>
+            <tr><th scope="col">Topic</th><th scope="col">Praised in</th><th scope="col">Per compliment</th><th scope="col">Points gained</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Staff</th><td class="num">40%</td><td class="num">+0.68</td><td class="num">+0.27</td></tr>
+            <tr><th scope="row">View</th><td class="num">60%</td><td class="num">+0.28</td><td class="num">+0.17</td></tr>
+            <tr><th scope="row">Hotel overall</th><td class="num">33%</td><td class="num">+0.47</td><td class="num">+0.16</td></tr>
+          </tbody>
+        </table>
+        <p class="doc-note">Points are out of 10 and work as priorities between topics, not as a forecast of your next score.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Evidence against simple alternatives -->
+  <section class="section evidence" id="evidence" aria-labelledby="evidence-title">
+    <div class="wrap">
+      <div class="prose">
+        <h2 id="evidence-title">Tested on hotels it had never seen</h2>
+        <p>Every model was checked against a free, simple alternative on data kept apart from training. If Roomor did not beat the simple alternative, it would not be worth using.</p>
+      </div>
+      <div class="table-scroll">
+        <table class="evidence-table">
+          <thead>
+            <tr>
+              <th scope="col">What we measured</th>
+              <th scope="col">Roomor</th>
+              <th scope="col">Simple alternative</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Guest score of a hotel, estimated from its reviews<span>224 European hotels, 82,681 reviews. Average error in points.</span></th>
+              <td class="num">0.31</td>
+              <td><span class="num">0.52</span><span>Always guess the average score, 8.37</span></td>
+            </tr>
+            <tr>
+              <th scope="row">The same, on Swiss hotels<span>10 hotels in eight Swiss towns, 300 reviews from 2026, copied by hand.</span></th>
+              <td class="num">0.34</td>
+              <td><span class="num">0.55</span><span>Always guess the average score</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Topics found in a sentence<span>3,466 sentences never used in training. F1 score, higher is better.</span></th>
+              <td class="num">0.86</td>
+              <td><span class="num">0.81</span><span>Keyword rules written by hand</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Same top problem as Booking’s own liked / disliked split<span>Reviews given as one block of text, 224 hotels.</span></th>
+              <td class="num">82%</td>
+              <td><span class="num">41%</span><span>Sentiment of the whole review, without cutting it</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Limits: what can go wrong, and how the manager should use the tool -->
+  <section class="section limits" id="limits" aria-labelledby="limits-title">
+    <div class="wrap limits-grid">
+      <div class="prose">
+        <h2 id="limits-title">Where Roomor can be wrong</h2>
+        <p>A ranking can send a renovation budget to the wrong place. That is why Roomor says where to look first, not what to do, and always shows the sentences behind each topic. It should start a decision, not end it.</p>
+      </div>
+      <dl class="limits-list">
+        <dt>It notices the topic more easily than the judgement.</dt>
+        <dd>“We didn’t hear a thing” can be counted as a noise complaint. On our ten Swiss test hotels, 41% of the complaints Roomor counted were wrong: praise read as criticism, or the right complaint filed under the wrong topic. The first place to look matched our own reading in 5 of 10 hotels when reviews kept Booking’s liked / disliked split, and in 1 of 10 when each review was one block of text. Strengths are easier: 26 of the 30 strengths to protect were right. Read the example sentences before acting, and use Booking’s format when you can.</dd>
+
+        <dt>Small samples move the ranking.</dt>
+        <dd>With 30 reviews, the first place to look agrees with the full picture only about half of the time; with 200 reviews, four times out of five. Use at least 100 reviews from the last 12 to 18 months.</dd>
+
+        <dt>Points are priorities, not promises.</dt>
+        <dd>The model sees which topics go with lower scores, not what causes them. It also squeezes differences between hotels: the order is reliable, the size of the gap is not.</dd>
+
+        <dt>It knows 21 topics and one language.</dt>
+        <dd>Air conditioning or a kettle in the room have no topic of their own. Reviews not in English are skipped. The models learned from big-city hotels in 2015–2017, not from Swiss mountain resorts.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <!-- Demo -->
+  <section class="section try" id="try" aria-labelledby="try-title">
+    <div class="wrap try-row">
+      <div class="prose">
+        <h2 id="try-title">Try it on your own hotel</h2>
+        <p>Upload a file or paste the reviews of one hotel and get the report in a few seconds. No account needed.</p>
+        <p class="small">The demo runs on your own computer: start it with <code>streamlit run app/app.py</code> from the project folder (see the README on GitHub), then open it here.</p>
+      </div>
+      <!-- The demo runs locally (Streamlit, port 8501). Replace the href if the demo is published online. -->
+      <a class="button button-large" href="http://localhost:8501" data-demo-link>Open the demo</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="team">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <svg class="logo logo-light" role="img" aria-label="Roomor"><use href="#roomor-logo"/></svg>
+      <p class="slogan">Your guests talk. We translate.</p>
+    </div>
+    <div class="footer-team">
+      <h2>Who we are</h2>
+      <p>Filippo Strafile and Flavio Massimo Campanile, students at the University of St.&nbsp;Gallen (HSG). Roomor is our project for Introduction to Machine Learning and Deep Learning, taught by Prof. Dr. Bruno Rodrigues, autumn 2026.</p>
+      <p><a href="https://github.com/FlavioCampanile/iMLDL_ProjectWork2026">Code and methodology on GitHub</a></p>
+    </div>
+    <div class="footer-data">
+      <h2>Data</h2>
+      <p>Topics and sentiment: <a href="https://www.kaggle.com/datasets/costastziouvas/hotel-reviews-aspects-sentiments-and-topics">HRAST</a> by Costas Tziouvas, CC BY-NC 4.0. Impact on the score: <a href="https://www.kaggle.com/datasets/jiashenliu/515k-hotel-reviews-data-in-europe">515K Hotel Reviews Data in Europe</a> by Jiashen Liu, CC0. We did not scrape any website.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Look of the live demo (app/app.py): Roomor colors, as on the website and in the PDF
+[theme]
+base = "light"
+primaryColor = "#7A5C46"
+backgroundColor = "#F6F2EC"
+secondaryBackgroundColor = "#EEE7DD"
+textColor = "#2B2420"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,169 @@
+method,topic,side,true,predicted,precision,recall,F1
+Model 1 on Booking blocks,Clean,Neg,14,17,0.6470588235294118,0.7857142857142857,0.7096774193548387
+Model 1 on Booking blocks,Clean,Pos,69,70,0.9428571428571428,0.9565217391304348,0.9496402877697842
+Model 1 on Booking blocks,Comfort,Neg,6,28,0.21428571428571427,1.0,0.35294117647058826
+Model 1 on Booking blocks,Comfort,Pos,48,66,0.6212121212121212,0.8541666666666666,0.7192982456140351
+Model 1 on Booking blocks,Facilities/Amenities,Neg,64,72,0.7638888888888888,0.859375,0.8088235294117647
+Model 1 on Booking blocks,Facilities/Amenities,Pos,87,49,0.7755102040816326,0.4367816091954023,0.5588235294117647
+Model 1 on Booking blocks,Location,Neg,31,36,0.5277777777777778,0.6129032258064516,0.5671641791044776
+Model 1 on Booking blocks,Location,Pos,153,157,0.9426751592356688,0.9673202614379085,0.9548387096774194
+Model 1 on Booking blocks,Restaurant (dinner),Neg,16,8,0.875,0.4375,0.5833333333333334
+Model 1 on Booking blocks,Restaurant (dinner),Pos,27,14,0.8571428571428571,0.4444444444444444,0.5853658536585366
+Model 1 on Booking blocks,Staff,Neg,12,22,0.4090909090909091,0.75,0.5294117647058824
+Model 1 on Booking blocks,Staff,Pos,163,159,0.9748427672955975,0.950920245398773,0.9627329192546584
+Model 1 on Booking blocks,View (Balcony),Neg,14,16,0.4375,0.5,0.4666666666666667
+Model 1 on Booking blocks,View (Balcony),Pos,71,68,0.9852941176470589,0.9436619718309859,0.9640287769784173
+Model 1 on Booking blocks,Breakfast,Neg,28,32,0.875,1.0,0.9333333333333333
+Model 1 on Booking blocks,Breakfast,Pos,89,88,0.9772727272727273,0.9662921348314607,0.9717514124293786
+Model 1 on Booking blocks,Room,Neg,42,79,0.4810126582278481,0.9047619047619048,0.628099173553719
+Model 1 on Booking blocks,Room,Pos,102,115,0.7913043478260869,0.8921568627450981,0.8387096774193549
+Model 1 on Booking blocks,Pool,Neg,4,4,0.75,0.75,0.75
+Model 1 on Booking blocks,Pool,Pos,11,11,0.9090909090909091,0.9090909090909091,0.9090909090909091
+Model 1 on Booking blocks,Beach,Neg,0,0,0.0,0.0,0.0
+Model 1 on Booking blocks,Beach,Pos,0,0,0.0,0.0,0.0
+Model 1 on Booking blocks,Bathroom/Shower (toilet),Neg,20,22,0.8636363636363636,0.95,0.9047619047619048
+Model 1 on Booking blocks,Bathroom/Shower (toilet),Pos,12,12,1.0,1.0,1.0
+Model 1 on Booking blocks,Bar,Neg,7,8,0.75,0.8571428571428571,0.8
+Model 1 on Booking blocks,Bar,Pos,12,14,0.7142857142857143,0.8333333333333334,0.7692307692307693
+Model 1 on Booking blocks,Bed,Neg,18,20,0.85,0.9444444444444444,0.8947368421052632
+Model 1 on Booking blocks,Bed,Pos,21,22,0.8636363636363636,0.9047619047619048,0.8837209302325582
+Model 1 on Booking blocks,Parking,Neg,13,13,1.0,1.0,1.0
+Model 1 on Booking blocks,Parking,Pos,9,8,0.875,0.7777777777777778,0.8235294117647058
+Model 1 on Booking blocks,Noise,Neg,20,27,0.7407407407407407,1.0,0.851063829787234
+Model 1 on Booking blocks,Noise,Pos,13,11,0.6363636363636364,0.5384615384615384,0.5833333333333334
+Model 1 on Booking blocks,Reception-checkin,Neg,8,11,0.36363636363636365,0.5,0.42105263157894735
+Model 1 on Booking blocks,Reception-checkin,Pos,25,17,0.8235294117647058,0.56,0.6666666666666666
+Model 1 on Booking blocks,Lift,Neg,2,2,1.0,1.0,1.0
+Model 1 on Booking blocks,Lift,Pos,3,2,1.0,0.6666666666666666,0.8
+Model 1 on Booking blocks,Value for money,Neg,28,34,0.6470588235294118,0.7857142857142857,0.7096774193548387
+Model 1 on Booking blocks,Value for money,Pos,15,26,0.38461538461538464,0.6666666666666666,0.4878048780487805
+Model 1 on Booking blocks,Wi-Fi,Neg,2,2,1.0,1.0,1.0
+Model 1 on Booking blocks,Wi-Fi,Pos,1,1,1.0,1.0,1.0
+Model 1 on Booking blocks,Generic,Neg,12,49,0.1836734693877551,0.75,0.29508196721311475
+Model 1 on Booking blocks,Generic,Pos,80,81,0.6790123456790124,0.6875,0.6832298136645962
+Fixed rule + Model 1 (one text),Clean,Neg,14,18,0.6666666666666666,0.8571428571428571,0.75
+Fixed rule + Model 1 (one text),Clean,Pos,69,71,0.9295774647887324,0.9565217391304348,0.9428571428571428
+Fixed rule + Model 1 (one text),Comfort,Neg,6,26,0.23076923076923078,1.0,0.375
+Fixed rule + Model 1 (one text),Comfort,Pos,48,66,0.6363636363636364,0.875,0.7368421052631579
+Fixed rule + Model 1 (one text),Facilities/Amenities,Neg,64,85,0.6470588235294118,0.859375,0.738255033557047
+Fixed rule + Model 1 (one text),Facilities/Amenities,Pos,87,40,0.875,0.40229885057471265,0.5511811023622047
+Fixed rule + Model 1 (one text),Location,Neg,31,34,0.5294117647058824,0.5806451612903226,0.5538461538461539
+Fixed rule + Model 1 (one text),Location,Pos,153,171,0.8713450292397661,0.9738562091503268,0.9197530864197531
+Fixed rule + Model 1 (one text),Restaurant (dinner),Neg,16,9,0.7777777777777778,0.4375,0.56
+Fixed rule + Model 1 (one text),Restaurant (dinner),Pos,27,14,0.8571428571428571,0.4444444444444444,0.5853658536585366
+Fixed rule + Model 1 (one text),Staff,Neg,12,25,0.32,0.6666666666666666,0.43243243243243246
+Fixed rule + Model 1 (one text),Staff,Pos,163,161,0.9627329192546584,0.950920245398773,0.9567901234567902
+Fixed rule + Model 1 (one text),View (Balcony),Neg,14,16,0.5,0.5714285714285714,0.5333333333333333
+Fixed rule + Model 1 (one text),View (Balcony),Pos,71,72,0.9722222222222222,0.9859154929577465,0.9790209790209791
+Fixed rule + Model 1 (one text),Breakfast,Neg,28,28,0.8571428571428571,0.8571428571428571,0.8571428571428571
+Fixed rule + Model 1 (one text),Breakfast,Pos,89,92,0.9456521739130435,0.9775280898876404,0.9613259668508287
+Fixed rule + Model 1 (one text),Room,Neg,42,84,0.4523809523809524,0.9047619047619048,0.6031746031746031
+Fixed rule + Model 1 (one text),Room,Pos,102,108,0.8148148148148148,0.8627450980392157,0.8380952380952381
+Fixed rule + Model 1 (one text),Pool,Neg,4,6,0.5,0.75,0.6
+Fixed rule + Model 1 (one text),Pool,Pos,11,9,1.0,0.8181818181818182,0.9
+Fixed rule + Model 1 (one text),Beach,Neg,0,0,0.0,0.0,0.0
+Fixed rule + Model 1 (one text),Beach,Pos,0,0,0.0,0.0,0.0
+Fixed rule + Model 1 (one text),Bathroom/Shower (toilet),Neg,20,28,0.6785714285714286,0.95,0.7916666666666666
+Fixed rule + Model 1 (one text),Bathroom/Shower (toilet),Pos,12,9,1.0,0.75,0.8571428571428571
+Fixed rule + Model 1 (one text),Bar,Neg,7,10,0.6,0.8571428571428571,0.7058823529411765
+Fixed rule + Model 1 (one text),Bar,Pos,12,12,0.6666666666666666,0.6666666666666666,0.6666666666666666
+Fixed rule + Model 1 (one text),Bed,Neg,18,20,0.9,1.0,0.9473684210526315
+Fixed rule + Model 1 (one text),Bed,Pos,21,22,0.9090909090909091,0.9523809523809523,0.9302325581395349
+Fixed rule + Model 1 (one text),Parking,Neg,13,14,0.7857142857142857,0.8461538461538461,0.8148148148148148
+Fixed rule + Model 1 (one text),Parking,Pos,9,7,0.5714285714285714,0.4444444444444444,0.5
+Fixed rule + Model 1 (one text),Noise,Neg,20,27,0.7037037037037037,0.95,0.8085106382978723
+Fixed rule + Model 1 (one text),Noise,Pos,13,12,0.5833333333333334,0.5384615384615384,0.56
+Fixed rule + Model 1 (one text),Reception-checkin,Neg,8,12,0.3333333333333333,0.5,0.4
+Fixed rule + Model 1 (one text),Reception-checkin,Pos,25,15,0.8666666666666667,0.52,0.65
+Fixed rule + Model 1 (one text),Lift,Neg,2,3,0.6666666666666666,1.0,0.8
+Fixed rule + Model 1 (one text),Lift,Pos,3,0,0.0,0.0,0.0
+Fixed rule + Model 1 (one text),Value for money,Neg,28,33,0.696969696969697,0.8214285714285714,0.7540983606557377
+Fixed rule + Model 1 (one text),Value for money,Pos,15,26,0.46153846153846156,0.8,0.5853658536585366
+Fixed rule + Model 1 (one text),Wi-Fi,Neg,2,2,1.0,1.0,1.0
+Fixed rule + Model 1 (one text),Wi-Fi,Pos,1,1,1.0,1.0,1.0
+Fixed rule + Model 1 (one text),Generic,Neg,12,42,0.16666666666666666,0.5833333333333334,0.25925925925925924
+Fixed rule + Model 1 (one text),Generic,Pos,80,85,0.6588235294117647,0.7,0.6787878787878788
+DistilBERT on Booking blocks,Clean,Neg,14,17,0.7058823529411765,0.8571428571428571,0.7741935483870968
+DistilBERT on Booking blocks,Clean,Pos,69,68,0.9852941176470589,0.9710144927536232,0.9781021897810219
+DistilBERT on Booking blocks,Comfort,Neg,6,29,0.20689655172413793,1.0,0.34285714285714286
+DistilBERT on Booking blocks,Comfort,Pos,48,65,0.676923076923077,0.9166666666666666,0.7787610619469026
+DistilBERT on Booking blocks,Facilities/Amenities,Neg,64,68,0.8382352941176471,0.890625,0.8636363636363636
+DistilBERT on Booking blocks,Facilities/Amenities,Pos,87,68,0.7941176470588235,0.6206896551724138,0.6967741935483871
+DistilBERT on Booking blocks,Location,Neg,31,36,0.6111111111111112,0.7096774193548387,0.6567164179104478
+DistilBERT on Booking blocks,Location,Pos,153,157,0.9363057324840764,0.9607843137254902,0.9483870967741935
+DistilBERT on Booking blocks,Restaurant (dinner),Neg,16,15,0.7333333333333333,0.6875,0.7096774193548387
+DistilBERT on Booking blocks,Restaurant (dinner),Pos,27,24,0.8333333333333334,0.7407407407407407,0.7843137254901961
+DistilBERT on Booking blocks,Staff,Neg,12,20,0.55,0.9166666666666666,0.6875
+DistilBERT on Booking blocks,Staff,Pos,163,159,0.9811320754716981,0.9570552147239264,0.968944099378882
+DistilBERT on Booking blocks,View (Balcony),Neg,14,14,0.5,0.5,0.5
+DistilBERT on Booking blocks,View (Balcony),Pos,71,69,0.9565217391304348,0.9295774647887324,0.9428571428571428
+DistilBERT on Booking blocks,Breakfast,Neg,28,35,0.8,1.0,0.8888888888888888
+DistilBERT on Booking blocks,Breakfast,Pos,89,87,0.9770114942528736,0.9550561797752809,0.9659090909090909
+DistilBERT on Booking blocks,Room,Neg,42,73,0.5616438356164384,0.9761904761904762,0.7130434782608696
+DistilBERT on Booking blocks,Room,Pos,102,110,0.8272727272727273,0.8921568627450981,0.8584905660377359
+DistilBERT on Booking blocks,Pool,Neg,4,5,0.6,0.75,0.6666666666666666
+DistilBERT on Booking blocks,Pool,Pos,11,15,0.7333333333333333,1.0,0.8461538461538461
+DistilBERT on Booking blocks,Beach,Neg,0,0,0.0,0.0,0.0
+DistilBERT on Booking blocks,Beach,Pos,0,5,0.0,0.0,0.0
+DistilBERT on Booking blocks,Bathroom/Shower (toilet),Neg,20,23,0.8260869565217391,0.95,0.8837209302325582
+DistilBERT on Booking blocks,Bathroom/Shower (toilet),Pos,12,12,1.0,1.0,1.0
+DistilBERT on Booking blocks,Bar,Neg,7,9,0.7777777777777778,1.0,0.875
+DistilBERT on Booking blocks,Bar,Pos,12,20,0.6,1.0,0.75
+DistilBERT on Booking blocks,Bed,Neg,18,22,0.7727272727272727,0.9444444444444444,0.85
+DistilBERT on Booking blocks,Bed,Pos,21,22,0.8636363636363636,0.9047619047619048,0.8837209302325582
+DistilBERT on Booking blocks,Parking,Neg,13,13,1.0,1.0,1.0
+DistilBERT on Booking blocks,Parking,Pos,9,9,0.8888888888888888,0.8888888888888888,0.8888888888888888
+DistilBERT on Booking blocks,Noise,Neg,20,30,0.6666666666666666,1.0,0.8
+DistilBERT on Booking blocks,Noise,Pos,13,9,0.5555555555555556,0.38461538461538464,0.45454545454545453
+DistilBERT on Booking blocks,Reception-checkin,Neg,8,17,0.35294117647058826,0.75,0.48
+DistilBERT on Booking blocks,Reception-checkin,Pos,25,20,0.6,0.48,0.5333333333333333
+DistilBERT on Booking blocks,Lift,Neg,2,2,1.0,1.0,1.0
+DistilBERT on Booking blocks,Lift,Pos,3,5,0.6,1.0,0.75
+DistilBERT on Booking blocks,Value for money,Neg,28,41,0.5609756097560976,0.8214285714285714,0.6666666666666666
+DistilBERT on Booking blocks,Value for money,Pos,15,20,0.5,0.6666666666666666,0.5714285714285714
+DistilBERT on Booking blocks,Wi-Fi,Neg,2,2,1.0,1.0,1.0
+DistilBERT on Booking blocks,Wi-Fi,Pos,1,1,1.0,1.0,1.0
+DistilBERT on Booking blocks,Generic,Neg,12,53,0.1509433962264151,0.6666666666666666,0.24615384615384617
+DistilBERT on Booking blocks,Generic,Pos,80,76,0.6710526315789473,0.6375,0.6538461538461539
+Fixed rule + DistilBERT (one text),Clean,Neg,14,17,0.7058823529411765,0.8571428571428571,0.7741935483870968
+Fixed rule + DistilBERT (one text),Clean,Pos,69,71,0.9436619718309859,0.9710144927536232,0.9571428571428572
+Fixed rule + DistilBERT (one text),Comfort,Neg,6,25,0.24,1.0,0.3870967741935484
+Fixed rule + DistilBERT (one text),Comfort,Pos,48,66,0.6666666666666666,0.9166666666666666,0.7719298245614035
+Fixed rule + DistilBERT (one text),Facilities/Amenities,Neg,64,77,0.7402597402597403,0.890625,0.8085106382978723
+Fixed rule + DistilBERT (one text),Facilities/Amenities,Pos,87,64,0.78125,0.5747126436781609,0.6622516556291391
+Fixed rule + DistilBERT (one text),Location,Neg,31,40,0.575,0.7419354838709677,0.647887323943662
+Fixed rule + DistilBERT (one text),Location,Pos,153,165,0.8909090909090909,0.9607843137254902,0.9245283018867925
+Fixed rule + DistilBERT (one text),Restaurant (dinner),Neg,16,15,0.7333333333333333,0.6875,0.7096774193548387
+Fixed rule + DistilBERT (one text),Restaurant (dinner),Pos,27,23,0.8695652173913043,0.7407407407407407,0.8
+Fixed rule + DistilBERT (one text),Staff,Neg,12,27,0.37037037037037035,0.8333333333333334,0.5128205128205128
+Fixed rule + DistilBERT (one text),Staff,Pos,163,158,0.9746835443037974,0.9447852760736196,0.9595015576323987
+Fixed rule + DistilBERT (one text),View (Balcony),Neg,14,14,0.5,0.5,0.5
+Fixed rule + DistilBERT (one text),View (Balcony),Pos,71,72,0.9583333333333334,0.971830985915493,0.965034965034965
+Fixed rule + DistilBERT (one text),Breakfast,Neg,28,33,0.7878787878787878,0.9285714285714286,0.8524590163934426
+Fixed rule + DistilBERT (one text),Breakfast,Pos,89,95,0.9157894736842105,0.9775280898876404,0.9456521739130435
+Fixed rule + DistilBERT (one text),Room,Neg,42,79,0.5189873417721519,0.9761904761904762,0.6776859504132231
+Fixed rule + DistilBERT (one text),Room,Pos,102,107,0.8598130841121495,0.9019607843137255,0.8803827751196173
+Fixed rule + DistilBERT (one text),Pool,Neg,4,8,0.5,1.0,0.6666666666666666
+Fixed rule + DistilBERT (one text),Pool,Pos,11,12,0.8333333333333334,0.9090909090909091,0.8695652173913043
+Fixed rule + DistilBERT (one text),Beach,Neg,0,0,0.0,0.0,0.0
+Fixed rule + DistilBERT (one text),Beach,Pos,0,5,0.0,0.0,0.0
+Fixed rule + DistilBERT (one text),Bathroom/Shower (toilet),Neg,20,27,0.7037037037037037,0.95,0.8085106382978723
+Fixed rule + DistilBERT (one text),Bathroom/Shower (toilet),Pos,12,10,0.9,0.75,0.8181818181818182
+Fixed rule + DistilBERT (one text),Bar,Neg,7,13,0.5384615384615384,1.0,0.7
+Fixed rule + DistilBERT (one text),Bar,Pos,12,14,0.6428571428571429,0.75,0.6923076923076923
+Fixed rule + DistilBERT (one text),Bed,Neg,18,21,0.8571428571428571,1.0,0.9230769230769231
+Fixed rule + DistilBERT (one text),Bed,Pos,21,23,0.8695652173913043,0.9523809523809523,0.9090909090909091
+Fixed rule + DistilBERT (one text),Parking,Neg,13,14,0.7857142857142857,0.8461538461538461,0.8148148148148148
+Fixed rule + DistilBERT (one text),Parking,Pos,9,7,0.5714285714285714,0.4444444444444444,0.5
+Fixed rule + DistilBERT (one text),Noise,Neg,20,31,0.6129032258064516,0.95,0.7450980392156863
+Fixed rule + DistilBERT (one text),Noise,Pos,13,10,0.5,0.38461538461538464,0.43478260869565216
+Fixed rule + DistilBERT (one text),Reception-checkin,Neg,8,20,0.3,0.75,0.42857142857142855
+Fixed rule + DistilBERT (one text),Reception-checkin,Pos,25,17,0.7058823529411765,0.48,0.5714285714285714
+Fixed rule + DistilBERT (one text),Lift,Neg,2,6,0.3333333333333333,1.0,0.5
+Fixed rule + DistilBERT (one text),Lift,Pos,3,3,0.3333333333333333,0.3333333333333333,0.3333333333333333
+Fixed rule + DistilBERT (one text),Value for money,Neg,28,39,0.5897435897435898,0.8214285714285714,0.6865671641791045
+Fixed rule + DistilBERT (one text),Value for money,Pos,15,21,0.5238095238095238,0.7333333333333333,0.6111111111111112
+Fixed rule + DistilBERT (one text),Wi-Fi,Neg,2,2,1.0,1.0,1.0
+Fixed rule + DistilBERT (one text),Wi-Fi,Pos,1,1,1.0,1.0,1.0
+Fixed rule + DistilBERT (one text),Generic,Neg,12,55,0.14545454545454545,0.6666666666666666,0.23880597014925373
+Fixed rule + DistilBERT (one text),Generic,Pos,80,72,0.625,0.5625,0.5921052631578947
